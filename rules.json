@@ -1,0 +1,52 @@
+{
+  "rules": [
+    {
+      "id": "R1",
+      "if": ["Mesin Mati Total"],
+      "then": "Cek Kelistrikan",
+      "priority": 1
+    },
+    {
+      "id": "R2",
+      "if": ["Mesin Berputar Lambat"],
+      "then": "Aki Lemah",
+      "priority": 2
+    },
+    {
+      "id": "R3",
+      "if": ["Lampu Redup"],
+      "then": "Aki Lemah",
+      "priority": 2
+    },
+    {
+      "id": "R4",
+      "if": ["Aki Lemah", "Tidak ada Karat pada Terminal"],
+      "then": "Ganti Aki",
+      "priority": 3
+    },
+    {
+      "id": "R5",
+      "if": ["Suara Klik saat Start"],
+      "then": "Aki Lemah",
+      "priority": 2
+    },
+    {
+      "id": "R6",
+      "if": ["Mesin Mati Total", "Tidak ada Suara"],
+      "then": "Fungsi Kelistrikan Terputus",
+      "priority": 4
+    },
+    {
+      "id": "R7",
+      "if": ["Aki Lemah"],
+      "then": "Mesin Sulit Start",
+      "priority": 1
+    },
+    {
+      "id": "R8",
+      "if": ["Cek Kelistrikan", "Terjadi Konsleting"],
+      "then": "Isolasi Kelistrikan",
+      "priority": 5
+    }
+  ]
+}
